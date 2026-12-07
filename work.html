@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelvin Appiah — Work &amp; Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a href="index.html" class="brand">Kelvin Appiah</a>
+      <button type="button" id="menuBtn" class="menu-btn" aria-label="Toggle menu">Menu</button>
+      <ul id="navList" class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="work.html">Work &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h1>Recent Samples</h1>
+      <div class="filters">
+        <button type="button" class="filter-btn active" data-type="all">All</button>
+        <button type="button" class="filter-btn" data-type="web">Web</button>
+        <button type="button" class="filter-btn" data-type="video">Video</button>
+      </div>
+
+      <div class="grid-2">
+        <article class="box item" data-type="web">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="HTML and CSS code on a dark screen">
+          <h3>Campus Study Club Page</h3>
+          <p>Event schedule and resource links built with HTML, CSS, and JavaScript.</p>
+        </article>
+
+        <article class="box item" data-type="video">
+          <img src="https://images.unsplash.com/photo-1536240478799-395687158381?auto=format&amp;fit=crop&amp;w=600&amp;q=80" alt="Camera lens and production gear on set">
+          <h3>Action Highlight Reel</h3>
+          <p>Short edit synced to beat drops with clean transitions and audio balance.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-box">
+      <h2>Send a Message</h2>
+      <form id="msgForm" class="form">
+        <label for="senderName">Your Name</label>
+        <input id="senderName" name="senderName" type="text" required>
+
+        <label for="senderEmail">Email</label>
+        <input id="senderEmail" name="senderEmail" type="email" required>
+
+        <label for="projectNote">What do you need?</label>
+        <textarea id="projectNote" name="projectNote" rows="4" required></textarea>
+
+        <button type="submit" class="btn">Send</button>
+        <p id="statusMsg" class="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>Kelvin Appiah &bull; Kumasi</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
